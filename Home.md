@@ -1,4 +1,4 @@
-## Arreglos
+# Arreglos
 un arreglo es un grupo de variables (llamadas elementos o componentes) que contienen valores, todos 
 del mismo tipo.Recuerde que los tipos en Java se dividen en dos categorías: tipos primitivos y tipos de referen-
 cia. Los arreglos son objetos, por lo que se consideran como tipos de referencia. Como veremos pronto, lo que 
@@ -16,9 +16,30 @@ también puede realizarse en dos pasos, como se muestra a continuación:
 * int c[ ];  // declara la variable arreglo
 * c = new int[12]; // crea el arreglo; lo asigna a la variable tipo arreglo
 
-### Codigo De Las Tablas De Multiplicar En Java
+## Codigo De Las Tablas De Multiplicar En Java
+
+* public static void main(String[] args) {
+*  int ciclo,resultado,numero;
+*   numero = 5;
+*  for(ciclo=1;ciclo<=10;ciclo=ciclo+1){
+*   resultado = numero * ciclo;
+*   System.out.println(numero + "*"+ ciclo + "=" + resultado);
+* }
+* }
 
 
+### Resultado:
+![](https://lh3.googleusercontent.com/-toZE9Cut14M/Wn-xFzYB78I/AAAAAAAAAIQ/ojgI6gmaYGU0TOadlwZu8lLS6WkZTaVJQCL0BGAs/w530-d-h298-n/Imagen1.png)
 
 
+## Codigo De Las Tablas De Multiplicar En Phyton
+
+* for i in range(1, 10):
+* for j in range(1, i+1):
+* print('{}x{}={}\t'.format(i, j, i*j), end='')
+* print()
+
+### Resultado:
+
+![](https://lh3.googleusercontent.com/-ONMrAmoY9Xs/Wn_AcAPIQII/AAAAAAAAAI8/l_zp85GHCnQTdFStYiCJRqZpL5gY5aD1wCL0BGAs/w530-d-h178-n/multiplicarphyton.png)
 
