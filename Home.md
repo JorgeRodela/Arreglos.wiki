@@ -4,6 +4,16 @@ del mismo tipo.Recuerde que los tipos en Java se dividen en dos categorías: tip
 cia. Los arreglos son objetos, por lo que se consideran como tipos de referencia. Como veremos pronto, lo que 
 consideramos generalmente como un arreglo es en realidad una referencia a un objeto arreglo en memoria.
 
+Arreglos multidimensionales pueden ser descritos como arreglos de arreglos. 
+Por ejemplo, un arreglo bidimensional se puede imaginar como una tabla 
+bidimensional de un tipo de dato concret
+o y uniforme.
+
+Los  Arreglos  multidimensionales no  están  limitados  a  dos índices (dos dimensiones).  Pueden  contener  tantos 
+índices como  sea necesario,  aunque  es raro tener que representar más de 3 dimensiones. 
+Solo considere la cantidad de  memoria  que  un  arreglo  con  muchos índicespuede  requerir.
+
+
 ## Declaración y Creación De Arreglos
 Los  objetos  arreglo  ocupan  espacio  en  memoria.  Al  igual  que  los  demás  objetos,  los  arreglos  se  crean  con  la  palabra clave new.Para crear un objeto arreglo, el programador especifi ca el tipo de cada elemento y el número.
 de elementos que se requieren para el arreglo, como parte de una expresión para crear un arreglo que utiliza la palabra clave new.Dicha expresión devuelve una referencia que puede almacenarse en una variable tipo arreglo. 
